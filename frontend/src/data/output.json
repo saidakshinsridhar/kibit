@@ -1,0 +1,44 @@
+[
+    {
+        "coin": "SHIB",
+        "avg_sentiment": 0.349832,
+        "mentions": 100,
+        "growth": 0.0,
+        "hype": 3.3949999999999996,
+        "engagement": 4421,
+        "mentions_norm": 0.5,
+        "hype_norm": 1.0,
+        "engagement_norm": 0.7033126293995859,
+        "growth_norm": 0.5,
+        "trend_score": 0.41026406293995865,
+        "label": "\ud83d\ude80 Bullish"
+    },
+    {
+        "coin": "DOGE",
+        "avg_sentiment": 0.571577,
+        "mentions": 100,
+        "growth": 0.0,
+        "hype": 1.195,
+        "engagement": 5854,
+        "mentions_norm": 0.5,
+        "hype_norm": 0.0,
+        "engagement_norm": 1.0,
+        "growth_norm": 0.5,
+        "trend_score": 0.3286308,
+        "label": "\u2696\ufe0f Neutral"
+    },
+    {
+        "coin": "PEPE",
+        "avg_sentiment": 0.499568,
+        "mentions": 100,
+        "growth": 0.0,
+        "hype": 1.416,
+        "engagement": 1024,
+        "mentions_norm": 0.5,
+        "hype_norm": 0.10045454545454542,
+        "engagement_norm": 0.0,
+        "growth_norm": 0.5,
+        "trend_score": 0.21991810909090911,
+        "label": "\ud83d\udd3b Bearish"
+    }
+]
